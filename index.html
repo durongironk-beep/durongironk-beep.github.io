@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Motors</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.polyfills.min.js"></script>
+</head>
+<body class="font-sans">
+
+  <!-- Sidebar / Menu -->
+  <aside class="bg-green-900 text-white w-64 h-screen p-4 fixed left-0 top-0 hidden md:block">
+    <h1 class="text-xl font-bold mb-6">Ruta Motors</h1>
+    <ul class="flex flex-col gap-4">
+      <li><a href="#home" class="hover:underline">Home</a></li>
+      <li><a href="#about" class="hover:underline">About Us</a></li>
+      <li><a href="#mission" class="hover:underline">Mission & Vision</a></li>
+      <li><a href="#why-choose" class="hover:underline">Why Choose Us</a></li>
+      <li><a href="#cars" class="hover:underline">Cars</a></li>
+      <li><a href="#contact" class="hover:underline">Contact</a></li>
+    </ul>
+  </aside>
+
+  <!-- Mobile Menu Button -->
+  <button class="fixed top-4 left-4 z-50 bg-green-700 text-white px-4 py-2 rounded md:hidden" onclick="document.querySelector('aside').classList.toggle('hidden')">
+    ☰ Menu
+  </button>
+
+  <!-- Main Content -->
+  <div class="ml-0 md:ml-64">
+
+    <!-- Home / Hero -->
+    <section id="home" class="h-screen flex flex-col justify-center items-center text-center bg-gray-100 px-6">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Find the perfect car for your lifestyle</h1>
+      <p class="text-lg md:text-xl text-gray-700 max-w-2xl mb-6">
+        Reliable, affordable, and designed for every need. From city runs to long road trips, explore cars that match safety, comfort, and budget.
+      </p>
+      <div class="flex space-x-4 mb-8">
+        <a href="#cars" class="bg-blue-600 text-white px-6 py-3 rounded-xl shadow hover:bg-blue-700">Explore Our Cars</a>
+        <a href="#about" class="bg-gray-800 text-white px-6 py-3 rounded-xl shadow hover:bg-gray-900">Get Started Now</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl">
+        <div class="p-4 bg-white shadow rounded-xl">✓ Advanced safety</div>
+        <div class="p-4 bg-white shadow rounded-xl">✓ Fuel efficiency</div>
+        <div class="p-4 bg-white shadow rounded-xl">✓ Connected tech</div>
+        <div class="p-4 bg-white shadow rounded-xl">✓ Warranty & service</div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-16 px-6 bg-white">
+      <h2 class="text-3xl font-bold mb-4">About Us</h2>
+      <p class="whitespace-pre-line">
+        Welcome to Ruta Motors
+
+        At Ruta Motors, we are passionate about cars and mobility. We are a leading agency dedicated to providing high-quality, safe, and reliable vehicles tailored to each client's needs. From economical cars perfect for everyday use to family, electric, work, tourism, and luxury models, our mission is to make your car buying experience easy, transparent, and satisfying.
+      </p>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="mission" class="py-16 px-6 bg-gray-50">
+      <h2 class="text-3xl font-bold mb-4">Mission & Vision</h2>
+      <p class="whitespace-pre-line">
+        Mission:
+        Provide reliable, efficient, and modern vehicles that meet the needs of every client, ensuring quality and safety in every purchase.
+
+        Vision:
+        Become the leading car agency in the region, recognized for innovation, customer service, and diverse vehicle options.
+      </p>
+    </section>
+
+    <!-- Why Choose Ruta Motors -->
+    <section id="why-choose" class="py-16 px-6 bg-gray-100">
+      <h2 class="text-3xl font-bold mb-6 text-center">Why Choose Ruta Motors</h2>
+      <div class="max-w-3xl mx-auto grid gap-4">
+        <div class="p-4 bg-white rounded shadow flex items-start">
+          <span class="text-green-600 text-2xl mr-3">✓</span>
+          <div>
+            <h3 class="font-semibold">Affordable financing options</h3>
+            <p>Flexible plans to fit your budget.</p>
+          </div>
+        </div>
+        <div class="p-4 bg-white rounded shadow flex items-start">
+          <span class="text-green-600 text-2xl mr-3">✓</span>
+          <div>
+            <h3 class="font-semibold">Warranty and maintenance included</h3>
+            <p>Peace of mind from day one.</p>
+          </div>
+        </div>
+        <div class="p-4 bg-white rounded shadow flex items-start">
+          <span class="text-green-600 text-2xl mr-3">✓</span>
+          <div>
+            <h3 class="font-semibold">Variety of models</h3>
+            <p>Something for every lifestyle.</p>
+          </div>
+        </div>
+        <div class="p-4 bg-white rounded shadow flex items-start">
+          <span class="text-green-600 text-2xl mr-3">✓</span>
+          <div>
+            <h3 class="font-semibold">Environmentally friendly choices</h3>
+            <p>Lower emissions, smarter driving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cars / Catalog -->
+    <section id="cars" class="py-16 px-6 bg-white">
+      <h2 class="text-3xl font-bold mb-8">Cars</h2>
+
+      <!-- Function to toggle hidden sections -->
+      <script>
+        function toggleCategory(id) {
+          const el = document.getElementById(id);
+          el.classList.toggle('hidden');
+        }
+      </script>
+
+      <!-- Economical -->
+      <div class="mb-12">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-semibold">Economical</h3>
+          <button onclick="toggleCategory('economical')" class="bg-green-700 text-white px-3 py-1 rounded">View Cars</button>
+        </div>
+        <div id="economical" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBr2yWVdTr5zTQTzQGv7oYJhyyhWPv1rMkTA&s" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Honda Civic 2013</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 6,000 – 8,000
+Engine: 4-cylinder, 1.8L, 140 hp
+Fuel Economy: City 28 MPG, Highway 39 MPG, Combined 32 MPG
+Why economical? Efficient engine, low maintenance costs, easy-to-find parts.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://www.automoli.com/common/vehicles/_assets/img/gallery/f41/hyundai-elantra-v-facelift-2013.jpg" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Hyundai Elantra 2013</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 6,000 – 7,500
+Engine: 4-cylinder, 1.8L, 148 hp
+Fuel Economy: City 28 MPG, Highway 38 MPG, Combined 32 MPG
+Why economical? Efficient engine, durable performance, low operating costs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Family -->
+      <div class="mb-12">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-semibold">Family</h3>
+          <button onclick="toggleCategory('family')" class="bg-green-700 text-white px-3 py-1 rounded">View Cars</button>
+        </div>
+        <div id="family" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://www.driveandreview.com/wp-content/uploads/2018/07/2018_ford_escape_review_10.jpg" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Ford Escape 2018</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 15,000 – 18,000
+Engine: 4-cylinder, 2.5L, 168 hp
+Fuel Economy: City 20 MPG, Highway 27 MPG, Combined 23 MPG
+Why ideal for families? Spacious interior, advanced technology, and reliable safety features.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://cdn.motor1.com/images/mgl/OXbgA/s1/4x3/lanzamiento-honda-cr-v-2017.webp" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Honda CRV 2017</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 16,000 – 19,000
+Engine: 4-cylinder, 2.4L, 184 hp
+Fuel Economy: City 25 MPG, Highway 31 MPG, Combined 27 MPG
+Why ideal for families? Spacious interior, fuel efficiency, and advanced safety.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Electric -->
+      <div class="mb-12">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-semibold">Electric</h3>
+          <button onclick="toggleCategory('electric')" class="bg-green-700 text-white px-3 py-1 rounded">View Cars</button>
+        </div>
+        <div id="electric" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_%28Greenwich%29.jpg/1200px-2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_%28Greenwich%29.jpg" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Tesla Cybertruck</h4>
+            <p class="text-sm whitespace-pre-line">USD 39,900
+Range: Up to 500 miles
+Performance: 0–60 mph in 2.9 s
+Technology: Advanced Autopilot, 17-inch touchscreen.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfjORXINwBNGVBA6dShEGeqi--_8VasOUvSg&s" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Tesla Model S</h4>
+            <p class="text-sm whitespace-pre-line">USD 89,990
+Range: Up to 405 miles
+Performance: 0–60 mph in 3.1 s
+Technology: Advanced Autopilot, 17-inch touchscreen, fast charging.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://www.edmunds.com/assets/m/cs/cms/8ebfbe03-8fe6-42c3-ac63-00953397c583/2025-ford-mustang-mach-e_600.jpg" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Ford Mustang Mach-E</h4>
+            <p class="text-sm whitespace-pre-line">USD 39,900
+Performance & Power: GT & Rally models deliver up to 480 hp
+Range & Charging: 250–320 miles per charge
+Advanced Technology: BlueCruise 1.2 hands-free
+Interior & Comfort: Spacious cabin, 15.5-inch screen
+Design & Utility: Panoramic roof, foldable seats, front trunk.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Work -->
+      <div class="mb-12">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-semibold">Work</h3>
+          <button onclick="toggleCategory('work')" class="bg-green-700 text-white px-3 py-1 rounded">View Cars</button>
+        </div>
+        <div id="work" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://www.yudefordhonduras.com/wp-content/uploads/2025/01/diseno-Ford-F150-Raptor.webp" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Ford F-150</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 30,000 – 50,000
+Engine: 3.3L V6 / 5.0L V8 options
+Payload & Towing: High capacity, ideal for work tasks
+Why work vehicle? Durable, versatile, and strong performance.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ77crgQMS977uR16yYlYhZQbCAMEZiXUYOw&s" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Chevrolet Silverado</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 28,000 – 48,000
+Engine: 4.3L V6 / 5.3L V8
+Payload & Towing: Excellent hauling capabilities
+Why work vehicle? Reliable, powerful, and built for heavy-duty tasks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tourism -->
+      <div class="mb-12">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-semibold">Tourism</h3>
+          <button onclick="toggleCategory('tourism')" class="bg-green-700 text-white px-3 py-1 rounded">View Cars</button>
+        </div>
+        <div id="tourism" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://di-enrollment-api.s3.amazonaws.com/toyota/models/2021/Camry/colors/midnight-black-metallic.jpg" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Toyota Camry 2021</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 24,000 – 30,000
+Engine: 2.5L 4-cylinder / 3.5L V6
+Comfort: Smooth ride, fuel-efficient, spacious interior
+Why tourism? Perfect for road trips and daily travel.</p>
+          </div>
+          <div class="border rounded p-4 shadow hover:shadow-lg transition-shadow duration-300">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/2021-honda-accord-hybrid-109-edit-1604961241.jpg?crop=0.591xw:0.499xh;0.0962xw,0.501xh&resize=2048:*" class="w-full h-56 object-contain mb-4 rounded" />
+            <h4 class="font-bold text-lg">Honda Accord 2021</h4>
+            <p class="text-sm whitespace-pre-line">Price: USD 25,000 – 32,000
+Engine: 1.5L turbo / 2.0L turbo
+Comfort: Comfortable seating, efficient, reliable
+Why tourism? Ideal for families or solo trips with high comfort and fuel economy.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 px-6 bg-gray-50">
+      <h2 class="text-3xl font-bold mb-4">Contact</h2>
+      <p>📧 Email: ruta.motors@gmail.com</p>
+      <p>📞 Phone: +504 8831-9451</p>
+      <p>📸 Instagram: RutaMotorsAgency</p>
+    </section>
+  </div>
+
+  <script>
+    // Initialize smooth scroll for anchor links
+    new SmoothScroll('a[href*="#"]', {
+      speed: 600,
+      offset: 64,
+    });
+  </script>
+</body>
+</html>
